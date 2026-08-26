@@ -1,0 +1,21 @@
+{
+    "model_type": "Optimized RandomForestRegressor",
+    "r2_score": 0.867,
+    "mae": 82.82,
+    "features": [
+        "Age",
+        "Gender_Encoded",
+        "Weight (kg)",
+        "Height (m)",
+        "Workout_Type_Code",
+        "Duration_mins",
+        "BMI",
+        "BMR_Est",
+        "Workload_Index"
+    ],
+    "best_hyperparams": {
+        "max_depth": 8,
+        "min_samples_split": 5,
+        "n_estimators": 100
+    }
+}

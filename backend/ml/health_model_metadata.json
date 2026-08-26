@@ -1,0 +1,20 @@
+{
+    "model_name": "RandomForestClassifier_HealthRisk",
+    "test_accuracy": 0.6253,
+    "f1_score": 0.6303,
+    "roc_auc": 0.6742,
+    "features": [
+        "age_years",
+        "gender_code",
+        "height",
+        "weight",
+        "bmi",
+        "active",
+        "age_bmi_risk_index"
+    ],
+    "best_hyperparams": {
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "n_estimators": 100
+    }
+}

@@ -1,0 +1,53 @@
+# ==============================================================================
+# DesiFit & Macro Planner - Git Ignore Configuration (.gitignore)
+# Excludes virtual environments, dependencies, secrets, databases & build files
+# ==============================================================================
+
+# Python & Bytecode
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+backend/venv/
+backend/env/
+
+# Environment Variables & Secrets (DO NOT COMMIT REAL API KEYS)
+.env
+.env.local
+.env.development.local
+.env.production.local
+backend/.env
+
+# Local Databases & Logs
+*.sqlite3
+*.db
+*.log
+db.sqlite3
+backend/db.sqlite3
+backend/data/*.db
+
+# Node.js & Frontend Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.npm
+.eslintcache
+
+# IDE & OS Temporary Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

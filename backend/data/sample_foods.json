@@ -1,0 +1,62 @@
+[
+  {
+    "id": "food_1",
+    "name": "Paneer Tikka (Grilled)",
+    "hindi_name": "पनीर टिक्का",
+    "category": "protein",
+    "serving_size": "100g",
+    "calories": 260.0,
+    "protein_g": 18.3,
+    "carbs_g": 6.1,
+    "fat_g": 18.0,
+    "is_veg": true
+  },
+  {
+    "id": "food_2",
+    "name": "Moong Dal Tadka",
+    "hindi_name": "मूंग दाल तड़का",
+    "category": "dal",
+    "serving_size": "1 bowl (150g)",
+    "calories": 145.0,
+    "protein_g": 8.5,
+    "carbs_g": 20.2,
+    "fat_g": 3.5,
+    "is_veg": true
+  },
+  {
+    "id": "food_3",
+    "name": "Whole Wheat Chapati",
+    "hindi_name": "गेहूं की रोटी",
+    "category": "carbs",
+    "serving_size": "1 roti (35g)",
+    "calories": 85.0,
+    "protein_g": 3.0,
+    "carbs_g": 17.5,
+    "fat_g": 0.5,
+    "is_veg": true
+  },
+  {
+    "id": "food_4",
+    "name": "Grilled Chicken Breast (Desi Spiced)",
+    "hindi_name": "मसाला ग्रिल्ड चिकन",
+    "category": "protein",
+    "serving_size": "150g",
+    "calories": 240.0,
+    "protein_g": 46.0,
+    "carbs_g": 2.0,
+    "fat_g": 5.0,
+    "is_veg": false
+  },
+  {
+    "id": "food_5",
+    "name": "Soya Chunks Curry",
+    "hindi_name": "सोया चंक्स करी",
+    "category": "protein",
+    "serving_size": "1 bowl (150g)",
+    "calories": 190.0,
+    "protein_g": 22.0,
+    "carbs_g": 14.0,
+    "fat_g": 4.5,
+    "is_veg": true
+  }
+]
